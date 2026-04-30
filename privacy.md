@@ -70,4 +70,4 @@ We may update this Privacy Policy from time to time. The "Last updated" date at 
 For privacy-related questions or requests, contact:
 
 **Hearthstone**
-Email: privacy@hearthstone.you
+Email: sherazsarahshere@gmail.com
