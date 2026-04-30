@@ -45,7 +45,7 @@ Your use of this service is also governed by our Privacy Policy, which describes
 For questions, support requests, or issues with the service, contact:
 
 **Hearthstone**
-Email: support@hearthstone.you
+Email: sherazsarahshere@gmail.com
 
 ## Changes to These Terms
 
